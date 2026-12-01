@@ -1,0 +1,7 @@
+::pos 22 46 165
+\frac{12}{18} = \frac{12 : 6}{18 : 6} = ==\frac{2}{3}==
+::pos 22 100 165
+\frac{2}{3} \cdot \frac{9}{4} = \frac{2 \cdot 9}{3 \cdot 4} = \frac{18}{12} = ==\frac{3}{2} = 1\frac{1}{2}==
+::pos 22 136 165
+\frac{3}{4} von 60 min = 60 min : 4 \cdot 3 = ==45 min==
+In einer Dreiviertelstunde sind 45 Minuten.

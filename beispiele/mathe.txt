@@ -1,0 +1,30 @@
+# Aufgabe 1
+Ein Rechteck ist 4,5 cm lang und 3 cm breit. Berechne den Flächeninhalt.
+
+A = a \cdot b = 4,5 cm \cdot 3 cm = ==13,5 cm²==
+Antwort: Das Rechteck hat einen Flächeninhalt von 13,5 cm².
+
+# Aufgabe 2
+a) \frac{3}{4} + \frac{1}{8} = \frac{6}{8} + \frac{1}{8} = ==\frac{7}{8}==
+b) 2x + 3 = 11   | -3
+    2x = 8   | :2
+    ==x = 4==
+Probe: 2 \cdot 4 + 3 = 11 (stimmt)
+c) \sqrt{144} = 12  und  x² = 49 \Rightarrow x = \pm 7
+
+# Aufgabe 3
+Rechne schriftlich.
+a)
+|  457
+| +128
+| ----
+|  585
+| ====
+b)
+| 23·14
+| -----
+|   23
+|    92
+| -----
+|   322
+| =====
