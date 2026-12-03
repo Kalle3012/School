@@ -1,0 +1,34 @@
+name: Kurs-Waechter
+# Muss auf dem Standard-Branch liegen, damit der Zeitplan läuft.
+# Prüft Mo-Fr alle 15 Minuten (ca. 7-23 Uhr deutscher Zeit) Positionen und Ideen
+# aus trading/watch.json und meldet Treffer sofort per Telegram.
+on:
+  schedule:
+    - cron: '*/15 6-21 * * 1-5'
+  workflow_dispatch:
+concurrency:
+  group: kurs-waechter
+permissions:
+  contents: read
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/trading-summary-dec-2026-7u6umf
+      - uses: actions/cache/restore@v4
+        with:
+          path: .waechter-state.json
+          key: waechter-${{ github.run_id }}
+          restore-keys: waechter-
+      - name: Kurse prüfen
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 trading/waechter.py --state .waechter-state.json
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .waechter-state.json
+          key: waechter-${{ github.run_id }}

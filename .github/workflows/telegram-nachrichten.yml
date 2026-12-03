@@ -1,0 +1,28 @@
+name: Telegram-Nachrichten
+# Schickt jede neue Datei in trading/nachrichten/ sofort an Telegram.
+on:
+  push:
+    branches: [claude/trading-summary-dec-2026-7u6umf]
+    paths: ['trading/nachrichten/**']
+permissions:
+  contents: read
+jobs:
+  senden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Neue Nachrichten senden
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            files=$(git diff --name-only --diff-filter=A "$BEFORE" HEAD -- trading/nachrichten/)
+          else
+            files=$(git diff-tree --no-commit-id --name-only --diff-filter=A -r HEAD -- trading/nachrichten/)
+          fi
+          if [ -z "$files" ]; then echo "Keine neuen Nachrichten"; exit 0; fi
+          python3 trading/telegram_send.py $files

@@ -1,0 +1,10 @@
+{
+  "stand": "2026-12-03 11:49 (Screenshot)",
+  "einstellungen": { "ko_warn_prozent": 5, "ko_kritisch_prozent": 2 },
+  "positionen": [
+    { "name": "Take-Two KO 199,91", "ticker": "TTWO", "richtung": "long", "ko": 199.91, "stopp": null, "ziel": null, "einstand_eur": 24.70 },
+    { "name": "Take-Two KO 218,07", "ticker": "TTWO", "richtung": "long", "ko": 218.07, "stopp": null, "ziel": null, "einstand_eur": 45.94 },
+    { "name": "Marvell KO 134,71", "ticker": "MRVL", "richtung": "long", "ko": 134.71, "stopp": null, "ziel": null, "einstand_eur": 7.12 }
+  ],
+  "ideen": []
+}
