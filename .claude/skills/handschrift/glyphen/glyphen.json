@@ -2,34 +2,58 @@
  "einheit_px": 110,
  "klassen": {
   "x": 1.0,
-  "ober": 1.4341679360243718,
-  "unter": 1.375,
-  "gross": 1.5576923076923077,
-  "ziffer": 1.4615209242544258
+  "ober": 1.4615384615384615,
+  "unter": 1.3314927646610815,
+  "gross": 1.5415079969535417,
+  "ziffer": 1.500294489861137
  },
  "glyphen": {
   "!": [
    {
     "datei": "u0021_1.png",
-    "grundlinie": 183.0,
+    "grundlinie": 188.0,
     "quelle": 1
    },
    {
     "datei": "u0021_2.png",
     "grundlinie": 174.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0021_3.png",
+    "grundlinie": 171.0,
+    "quelle": 3
    }
   ],
   "\"": [
    {
     "datei": "u0022_1.png",
-    "grundlinie": 177.35,
+    "grundlinie": 175.57,
     "quelle": 1
    },
    {
     "datei": "u0022_2.png",
-    "grundlinie": 177.35,
+    "grundlinie": 175.57,
     "quelle": 2
+   },
+   {
+    "datei": "u0022_3.png",
+    "grundlinie": 175.57,
+    "quelle": 3
+   }
+  ],
+  "#": [
+   {
+    "datei": "u0023_1.png",
+    "grundlinie": 169.0,
+    "quelle": 3
+   }
+  ],
+  "$": [
+   {
+    "datei": "u0024_1.png",
+    "grundlinie": 200.28,
+    "quelle": 3
    }
   ],
   "%": [
@@ -37,34 +61,66 @@
     "datei": "u0025_1.png",
     "grundlinie": 175.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0025_2.png",
+    "grundlinie": 175.0,
+    "quelle": 3
    }
   ],
   "&": [
    {
     "datei": "u0026_1.png",
-    "grundlinie": 175.0,
+    "grundlinie": 174.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0026_2.png",
+    "grundlinie": 171.0,
+    "quelle": 3
    }
   ],
   "'": [
    {
     "datei": "u0027_1.png",
-    "grundlinie": 177.35,
+    "grundlinie": 175.57,
     "quelle": 1
+   },
+   {
+    "datei": "u0027_2.png",
+    "grundlinie": 175.57,
+    "quelle": 3
    }
   ],
   "(": [
    {
     "datei": "u0028_1.png",
-    "grundlinie": 150.47,
+    "grundlinie": 184.58,
     "quelle": 2
+   },
+   {
+    "datei": "u0028_2.png",
+    "grundlinie": 186.08,
+    "quelle": 3
    }
   ],
   ")": [
    {
     "datei": "u0029_1.png",
-    "grundlinie": 155.97,
+    "grundlinie": 186.08,
     "quelle": 2
+   },
+   {
+    "datei": "u0029_2.png",
+    "grundlinie": 188.08,
+    "quelle": 3
+   }
+  ],
+  "*": [
+   {
+    "datei": "u002a_1.png",
+    "grundlinie": 175.57,
+    "quelle": 3
    }
   ],
   "+": [
@@ -72,6 +128,11 @@
     "datei": "u002b_1.png",
     "grundlinie": 126.3,
     "quelle": 2
+   },
+   {
+    "datei": "u002b_2.png",
+    "grundlinie": 122.8,
+    "quelle": 3
    }
   ],
   ",": [
@@ -79,6 +140,11 @@
     "datei": "u002c_1.png",
     "grundlinie": 32.4,
     "quelle": 1
+   },
+   {
+    "datei": "u002c_2.png",
+    "grundlinie": 32.4,
+    "quelle": 3
    }
   ],
   "-": [
@@ -86,6 +152,11 @@
     "datei": "u002d_1.png",
     "grundlinie": 76.2,
     "quelle": 2
+   },
+   {
+    "datei": "u002d_2.png",
+    "grundlinie": 74.2,
+    "quelle": 3
    }
   ],
   ".": [
@@ -93,83 +164,143 @@
     "datei": "u002e_1.png",
     "grundlinie": 28.0,
     "quelle": 1
+   },
+   {
+    "datei": "u002e_2.png",
+    "grundlinie": 30.0,
+    "quelle": 3
    }
   ],
   "/": [
    {
     "datei": "u002f_1.png",
-    "grundlinie": 164.37,
+    "grundlinie": 179.98,
     "quelle": 2
+   },
+   {
+    "datei": "u002f_2.png",
+    "grundlinie": 180.48,
+    "quelle": 3
    }
   ],
   "0": [
    {
     "datei": "u0030_1.png",
-    "grundlinie": 166.0,
+    "grundlinie": 169.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0030_2.png",
+    "grundlinie": 170.0,
+    "quelle": 3
    }
   ],
   "1": [
    {
     "datei": "u0031_1.png",
-    "grundlinie": 146.0,
+    "grundlinie": 154.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0031_2.png",
+    "grundlinie": 161.0,
+    "quelle": 3
    }
   ],
   "2": [
    {
     "datei": "u0032_1.png",
-    "grundlinie": 159.0,
+    "grundlinie": 165.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0032_2.png",
+    "grundlinie": 170.0,
+    "quelle": 3
    }
   ],
   "3": [
    {
     "datei": "u0033_1.png",
-    "grundlinie": 178.0,
+    "grundlinie": 177.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0033_2.png",
+    "grundlinie": 175.0,
+    "quelle": 3
    }
   ],
   "4": [
    {
     "datei": "u0034_1.png",
-    "grundlinie": 157.0,
+    "grundlinie": 164.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0034_2.png",
+    "grundlinie": 169.0,
+    "quelle": 3
    }
   ],
   "5": [
    {
     "datei": "u0035_1.png",
-    "grundlinie": 141.0,
+    "grundlinie": 151.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0035_2.png",
+    "grundlinie": 160.0,
+    "quelle": 3
    }
   ],
   "6": [
    {
     "datei": "u0036_1.png",
-    "grundlinie": 177.0,
+    "grundlinie": 173.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0036_2.png",
+    "grundlinie": 167.0,
+    "quelle": 3
    }
   ],
   "7": [
    {
     "datei": "u0037_1.png",
-    "grundlinie": 158.0,
+    "grundlinie": 164.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0037_2.png",
+    "grundlinie": 167.0,
+    "quelle": 3
    }
   ],
   "8": [
    {
     "datei": "u0038_1.png",
-    "grundlinie": 163.0,
+    "grundlinie": 167.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0038_2.png",
+    "grundlinie": 168.0,
+    "quelle": 3
    }
   ],
   "9": [
    {
     "datei": "u0039_1.png",
-    "grundlinie": 166.0,
+    "grundlinie": 169.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0039_2.png",
+    "grundlinie": 171.0,
+    "quelle": 3
    }
   ],
   ":": [
@@ -182,6 +313,11 @@
     "datei": "u003a_2.png",
     "grundlinie": 113.0,
     "quelle": 2
+   },
+   {
+    "datei": "u003a_3.png",
+    "grundlinie": 126.0,
+    "quelle": 3
    }
   ],
   ";": [
@@ -189,6 +325,18 @@
     "datei": "u003b_1.png",
     "grundlinie": 110.5,
     "quelle": 1
+   },
+   {
+    "datei": "u003b_2.png",
+    "grundlinie": 110.5,
+    "quelle": 3
+   }
+  ],
+  "<": [
+   {
+    "datei": "u003c_1.png",
+    "grundlinie": 112.5,
+    "quelle": 3
    }
   ],
   "=": [
@@ -196,6 +344,18 @@
     "datei": "u003d_1.png",
     "grundlinie": 103.0,
     "quelle": 2
+   },
+   {
+    "datei": "u003d_2.png",
+    "grundlinie": 101.0,
+    "quelle": 3
+   }
+  ],
+  ">": [
+   {
+    "datei": "u003e_1.png",
+    "grundlinie": 113.5,
+    "quelle": 3
    }
   ],
   "?": [
@@ -208,97 +368,142 @@
     "datei": "u003f_2.png",
     "grundlinie": 176.0,
     "quelle": 2
+   },
+   {
+    "datei": "u003f_3.png",
+    "grundlinie": 171.0,
+    "quelle": 3
    }
   ],
   "@": [
    {
     "datei": "u0040_1.png",
-    "grundlinie": 198.8,
+    "grundlinie": 194.8,
     "quelle": 2
+   },
+   {
+    "datei": "u0040_2.png",
+    "grundlinie": 184.8,
+    "quelle": 3
    }
   ],
   "A": [
    {
     "datei": "u0041_1.png",
-    "grundlinie": 177.0,
+    "grundlinie": 175.0,
     "quelle": 1
    },
    {
     "datei": "u0041_2.png",
-    "grundlinie": 177.0,
+    "grundlinie": 175.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0041_3.png",
+    "grundlinie": 174.0,
+    "quelle": 4
    }
   ],
   "B": [
    {
     "datei": "u0042_1.png",
-    "grundlinie": 166.0,
+    "grundlinie": 169.0,
     "quelle": 1
    },
    {
     "datei": "u0042_2.png",
-    "grundlinie": 155.0,
+    "grundlinie": 157.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0042_3.png",
+    "grundlinie": 169.0,
+    "quelle": 4
    }
   ],
   "C": [
    {
     "datei": "u0043_1.png",
-    "grundlinie": 175.0,
+    "grundlinie": 173.0,
     "quelle": 1
    },
    {
     "datei": "u0043_2.png",
-    "grundlinie": 164.0,
+    "grundlinie": 162.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0043_3.png",
+    "grundlinie": 165.0,
+    "quelle": 4
    }
   ],
   "D": [
    {
     "datei": "u0044_1.png",
-    "grundlinie": 182.0,
+    "grundlinie": 179.0,
     "quelle": 1
    },
    {
     "datei": "u0044_2.png",
-    "grundlinie": 175.0,
+    "grundlinie": 173.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0044_3.png",
+    "grundlinie": 174.0,
+    "quelle": 4
    }
   ],
   "E": [
    {
     "datei": "u0045_1.png",
-    "grundlinie": 176.0,
+    "grundlinie": 174.0,
     "quelle": 1
    },
    {
     "datei": "u0045_2.png",
-    "grundlinie": 178.0,
+    "grundlinie": 176.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0045_3.png",
+    "grundlinie": 173.0,
+    "quelle": 4
    }
   ],
   "F": [
    {
     "datei": "u0046_1.png",
-    "grundlinie": 164.0,
+    "grundlinie": 165.0,
     "quelle": 1
    },
    {
     "datei": "u0046_2.png",
-    "grundlinie": 168.0,
+    "grundlinie": 170.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0046_3.png",
+    "grundlinie": 172.0,
+    "quelle": 4
    }
   ],
   "G": [
    {
     "datei": "u0047_1.png",
-    "grundlinie": 164.0,
+    "grundlinie": 167.0,
     "quelle": 1
    },
    {
     "datei": "u0047_2.png",
-    "grundlinie": 161.0,
+    "grundlinie": 164.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0047_3.png",
+    "grundlinie": 172.0,
+    "quelle": 4
    }
   ],
   "H": [
@@ -311,186 +516,266 @@
     "datei": "u0048_2.png",
     "grundlinie": 165.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0048_3.png",
+    "grundlinie": 166.0,
+    "quelle": 4
    }
   ],
   "I": [
    {
     "datei": "u0049_1.png",
-    "grundlinie": 157.0,
+    "grundlinie": 159.0,
     "quelle": 1
    },
    {
     "datei": "u0049_2.png",
-    "grundlinie": 157.0,
+    "grundlinie": 159.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0049_3.png",
+    "grundlinie": 163.0,
+    "quelle": 4
    }
   ],
   "J": [
    {
     "datei": "u004a_1.png",
-    "grundlinie": 185.0,
+    "grundlinie": 183.0,
     "quelle": 1
    },
    {
     "datei": "u004a_2.png",
-    "grundlinie": 174.0,
+    "grundlinie": 172.0,
     "quelle": 2
+   },
+   {
+    "datei": "u004a_3.png",
+    "grundlinie": 176.0,
+    "quelle": 4
    }
   ],
   "K": [
    {
     "datei": "u004b_1.png",
-    "grundlinie": 190.0,
+    "grundlinie": 187.0,
     "quelle": 1
    },
    {
     "datei": "u004b_2.png",
-    "grundlinie": 179.0,
+    "grundlinie": 177.0,
     "quelle": 2
+   },
+   {
+    "datei": "u004b_3.png",
+    "grundlinie": 180.0,
+    "quelle": 4
    }
   ],
   "L": [
    {
     "datei": "u004c_1.png",
-    "grundlinie": 192.0,
+    "grundlinie": 187.0,
     "quelle": 1
    },
    {
     "datei": "u004c_2.png",
-    "grundlinie": 183.0,
+    "grundlinie": 179.0,
     "quelle": 2
+   },
+   {
+    "datei": "u004c_3.png",
+    "grundlinie": 177.0,
+    "quelle": 4
    }
   ],
   "M": [
    {
     "datei": "u004d_1.png",
-    "grundlinie": 197.0,
+    "grundlinie": 194.0,
     "quelle": 1
    },
    {
     "datei": "u004d_2.png",
-    "grundlinie": 189.0,
+    "grundlinie": 186.0,
     "quelle": 2
+   },
+   {
+    "datei": "u004d_3.png",
+    "grundlinie": 187.0,
+    "quelle": 4
    }
   ],
   "N": [
    {
     "datei": "u004e_1.png",
-    "grundlinie": 180.0,
+    "grundlinie": 181.0,
     "quelle": 1
    },
    {
     "datei": "u004e_2.png",
-    "grundlinie": 171.0,
+    "grundlinie": 172.0,
     "quelle": 2
+   },
+   {
+    "datei": "u004e_3.png",
+    "grundlinie": 178.0,
+    "quelle": 4
    }
   ],
   "O": [
    {
     "datei": "u004f_1.png",
-    "grundlinie": 172.0,
+    "grundlinie": 174.0,
     "quelle": 1
    },
    {
     "datei": "u004f_2.png",
-    "grundlinie": 163.0,
+    "grundlinie": 165.0,
     "quelle": 2
+   },
+   {
+    "datei": "u004f_3.png",
+    "grundlinie": 173.0,
+    "quelle": 4
    }
   ],
   "P": [
    {
     "datei": "u0050_1.png",
-    "grundlinie": 172.0,
+    "grundlinie": 170.0,
     "quelle": 1
    },
    {
     "datei": "u0050_2.png",
-    "grundlinie": 166.0,
+    "grundlinie": 164.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0050_3.png",
+    "grundlinie": 164.0,
+    "quelle": 4
    }
   ],
   "Q": [
    {
     "datei": "u0051_1.png",
-    "grundlinie": 200.0,
+    "grundlinie": 195.0,
     "quelle": 1
    },
    {
     "datei": "u0051_2.png",
-    "grundlinie": 193.0,
+    "grundlinie": 188.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0051_3.png",
+    "grundlinie": 185.0,
+    "quelle": 4
    }
   ],
   "R": [
    {
     "datei": "u0052_1.png",
-    "grundlinie": 191.0,
+    "grundlinie": 185.0,
     "quelle": 1
    },
    {
     "datei": "u0052_2.png",
-    "grundlinie": 187.0,
+    "grundlinie": 181.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0052_3.png",
+    "grundlinie": 173.0,
+    "quelle": 4
    }
   ],
   "S": [
    {
     "datei": "u0053_1.png",
-    "grundlinie": 192.0,
+    "grundlinie": 187.0,
     "quelle": 1
    },
    {
     "datei": "u0053_2.png",
-    "grundlinie": 180.0,
+    "grundlinie": 176.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0053_3.png",
+    "grundlinie": 175.0,
+    "quelle": 4
    }
   ],
   "T": [
    {
     "datei": "u0054_1.png",
-    "grundlinie": 191.0,
+    "grundlinie": 186.0,
     "quelle": 1
    },
    {
     "datei": "u0054_2.png",
-    "grundlinie": 187.0,
+    "grundlinie": 182.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0054_3.png",
+    "grundlinie": 178.0,
+    "quelle": 4
    }
   ],
   "U": [
    {
     "datei": "u0055_1.png",
-    "grundlinie": 186.0,
+    "grundlinie": 182.0,
     "quelle": 1
    },
    {
     "datei": "u0055_2.png",
-    "grundlinie": 176.0,
+    "grundlinie": 172.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0055_3.png",
+    "grundlinie": 173.0,
+    "quelle": 4
    }
   ],
   "V": [
    {
     "datei": "u0056_1.png",
-    "grundlinie": 204.0,
+    "grundlinie": 201.0,
     "quelle": 1
    },
    {
     "datei": "u0056_2.png",
-    "grundlinie": 200.0,
+    "grundlinie": 197.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0056_3.png",
+    "grundlinie": 195.0,
+    "quelle": 4
    }
   ],
   "W": [
    {
     "datei": "u0057_1.png",
-    "grundlinie": 209.0,
+    "grundlinie": 206.0,
     "quelle": 1
    },
    {
     "datei": "u0057_2.png",
-    "grundlinie": 204.0,
+    "grundlinie": 202.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0057_3.png",
+    "grundlinie": 202.0,
+    "quelle": 4
    }
   ],
   "X": [
@@ -503,102 +788,189 @@
     "datei": "u0058_2.png",
     "grundlinie": 178.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0058_3.png",
+    "grundlinie": 182.0,
+    "quelle": 4
    }
   ],
   "Y": [
    {
     "datei": "u0059_1.png",
-    "grundlinie": 198.0,
+    "grundlinie": 193.0,
     "quelle": 1
    },
    {
     "datei": "u0059_2.png",
-    "grundlinie": 190.0,
+    "grundlinie": 185.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0059_3.png",
+    "grundlinie": 181.0,
+    "quelle": 4
    }
   ],
   "Z": [
    {
     "datei": "u005a_1.png",
-    "grundlinie": 202.0,
+    "grundlinie": 196.0,
     "quelle": 1
    },
    {
     "datei": "u005a_2.png",
-    "grundlinie": 184.0,
+    "grundlinie": 178.0,
     "quelle": 2
+   },
+   {
+    "datei": "u005a_3.png",
+    "grundlinie": 179.0,
+    "quelle": 4
+   }
+  ],
+  "[": [
+   {
+    "datei": "u005b_1.png",
+    "grundlinie": 182.08,
+    "quelle": 3
+   }
+  ],
+  "\\": [
+   {
+    "datei": "u005c_1.png",
+    "grundlinie": 177.98,
+    "quelle": 3
+   }
+  ],
+  "]": [
+   {
+    "datei": "u005d_1.png",
+    "grundlinie": 180.58,
+    "quelle": 3
+   }
+  ],
+  "^": [
+   {
+    "datei": "u005e_1.png",
+    "grundlinie": 175.57,
+    "quelle": 3
+   }
+  ],
+  "_": [
+   {
+    "datei": "u005f_1.png",
+    "grundlinie": 6.2,
+    "quelle": 3
+   }
+  ],
+  "`": [
+   {
+    "datei": "u0060_1.png",
+    "grundlinie": 175.57,
+    "quelle": 3
    }
   ],
   "a": [
    {
     "datei": "u0061_1.png",
-    "grundlinie": 121.0,
+    "grundlinie": 120.0,
     "quelle": 1
    },
    {
     "datei": "u0061_2.png",
     "grundlinie": 114.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0061_3.png",
+    "grundlinie": 116.0,
+    "quelle": 4
    }
   ],
   "b": [
    {
     "datei": "u0062_1.png",
-    "grundlinie": 162.0,
+    "grundlinie": 166.0,
     "quelle": 1
    },
    {
     "datei": "u0062_2.png",
-    "grundlinie": 163.0,
+    "grundlinie": 166.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0062_3.png",
+    "grundlinie": 170.0,
+    "quelle": 4
    }
   ],
   "c": [
    {
     "datei": "u0063_1.png",
-    "grundlinie": 112.0,
+    "grundlinie": 113.0,
     "quelle": 1
    },
    {
     "datei": "u0063_2.png",
-    "grundlinie": 111.0,
+    "grundlinie": 112.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0063_3.png",
+    "grundlinie": 115.0,
+    "quelle": 4
    }
   ],
   "d": [
    {
     "datei": "u0064_1.png",
-    "grundlinie": 177.0,
+    "grundlinie": 179.0,
     "quelle": 1
    },
    {
     "datei": "u0064_2.png",
-    "grundlinie": 173.0,
+    "grundlinie": 175.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0064_3.png",
+    "grundlinie": 177.0,
+    "quelle": 4
    }
   ],
   "e": [
    {
     "datei": "u0065_1.png",
-    "grundlinie": 115.0,
+    "grundlinie": 116.0,
     "quelle": 1
    },
    {
     "datei": "u0065_2.png",
-    "grundlinie": 122.0,
+    "grundlinie": 123.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0065_3.png",
+    "grundlinie": 121.0,
+    "quelle": 4
    }
   ],
   "f": [
    {
     "datei": "u0066_1.png",
-    "grundlinie": 160.0,
+    "grundlinie": 162.0,
     "quelle": 1
    },
    {
     "datei": "u0066_2.png",
-    "grundlinie": 154.0,
+    "grundlinie": 156.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0066_3.png",
+    "grundlinie": 159.0,
+    "quelle": 4
    }
   ],
   "g": [
@@ -611,90 +983,130 @@
     "datei": "u0067_2.png",
     "grundlinie": 120.4,
     "quelle": 2
+   },
+   {
+    "datei": "u0067_3.png",
+    "grundlinie": 120.4,
+    "quelle": 4
    }
   ],
   "h": [
    {
     "datei": "u0068_1.png",
-    "grundlinie": 155.0,
+    "grundlinie": 158.0,
     "quelle": 1
    },
    {
     "datei": "u0068_2.png",
-    "grundlinie": 155.0,
+    "grundlinie": 158.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0068_3.png",
+    "grundlinie": 162.0,
+    "quelle": 4
    }
   ],
   "i": [
    {
     "datei": "u0069_1.png",
-    "grundlinie": 170.0,
+    "grundlinie": 160.0,
     "quelle": 1
    },
    {
     "datei": "u0069_2.png",
-    "grundlinie": 168.0,
+    "grundlinie": 158.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0069_3.png",
+    "grundlinie": 152.0,
+    "quelle": 4
    }
   ],
   "k": [
    {
     "datei": "u006b_1.png",
-    "grundlinie": 158.0,
+    "grundlinie": 164.0,
     "quelle": 1
    },
    {
     "datei": "u006b_2.png",
-    "grundlinie": 152.0,
+    "grundlinie": 157.0,
     "quelle": 2
+   },
+   {
+    "datei": "u006b_3.png",
+    "grundlinie": 167.0,
+    "quelle": 4
    }
   ],
   "l": [
    {
     "datei": "u006c_1.png",
-    "grundlinie": 164.0,
+    "grundlinie": 167.0,
     "quelle": 1
    },
    {
     "datei": "u006c_2.png",
-    "grundlinie": 169.0,
+    "grundlinie": 173.0,
     "quelle": 2
+   },
+   {
+    "datei": "u006c_3.png",
+    "grundlinie": 174.0,
+    "quelle": 4
    }
   ],
   "m": [
    {
     "datei": "u006d_1.png",
-    "grundlinie": 109.0,
+    "grundlinie": 107.0,
     "quelle": 1
    },
    {
     "datei": "u006d_2.png",
-    "grundlinie": 112.0,
+    "grundlinie": 110.0,
     "quelle": 2
+   },
+   {
+    "datei": "u006d_3.png",
+    "grundlinie": 107.0,
+    "quelle": 4
    }
   ],
   "n": [
    {
     "datei": "u006e_1.png",
-    "grundlinie": 122.0,
+    "grundlinie": 119.0,
     "quelle": 1
    },
    {
     "datei": "u006e_2.png",
-    "grundlinie": 125.0,
+    "grundlinie": 122.0,
     "quelle": 2
+   },
+   {
+    "datei": "u006e_3.png",
+    "grundlinie": 116.0,
+    "quelle": 4
    }
   ],
   "o": [
    {
     "datei": "u006f_1.png",
-    "grundlinie": 125.0,
+    "grundlinie": 120.0,
     "quelle": 1
    },
    {
     "datei": "u006f_2.png",
-    "grundlinie": 121.0,
+    "grundlinie": 117.0,
     "quelle": 2
+   },
+   {
+    "datei": "u006f_3.png",
+    "grundlinie": 112.0,
+    "quelle": 4
    }
   ],
   "p": [
@@ -707,6 +1119,11 @@
     "datei": "u0070_2.png",
     "grundlinie": 120.4,
     "quelle": 2
+   },
+   {
+    "datei": "u0070_3.png",
+    "grundlinie": 120.4,
+    "quelle": 4
    }
   ],
   "q": [
@@ -719,30 +1136,45 @@
     "datei": "u0071_2.png",
     "grundlinie": 120.4,
     "quelle": 2
+   },
+   {
+    "datei": "u0071_3.png",
+    "grundlinie": 120.4,
+    "quelle": 4
    }
   ],
   "r": [
    {
     "datei": "u0072_1.png",
-    "grundlinie": 104.0,
+    "grundlinie": 101.0,
     "quelle": 1
    },
    {
     "datei": "u0072_2.png",
-    "grundlinie": 102.0,
+    "grundlinie": 99.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0072_3.png",
+    "grundlinie": 95.0,
+    "quelle": 4
    }
   ],
   "s": [
    {
     "datei": "u0073_1.png",
-    "grundlinie": 120.0,
+    "grundlinie": 121.0,
     "quelle": 1
    },
    {
     "datei": "u0073_2.png",
     "grundlinie": 118.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0073_3.png",
+    "grundlinie": 120.0,
+    "quelle": 4
    }
   ],
   "t": [
@@ -753,56 +1185,81 @@
    },
    {
     "datei": "u0074_2.png",
-    "grundlinie": 174.0,
+    "grundlinie": 175.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0074_3.png",
+    "grundlinie": 175.0,
+    "quelle": 4
    }
   ],
   "u": [
    {
     "datei": "u0075_1.png",
-    "grundlinie": 115.0,
+    "grundlinie": 116.0,
     "quelle": 1
    },
    {
     "datei": "u0075_2.png",
-    "grundlinie": 113.0,
+    "grundlinie": 114.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0075_3.png",
+    "grundlinie": 116.0,
+    "quelle": 4
    }
   ],
   "v": [
    {
     "datei": "u0076_1.png",
-    "grundlinie": 119.0,
+    "grundlinie": 118.0,
     "quelle": 1
    },
    {
     "datei": "u0076_2.png",
     "grundlinie": 123.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0076_3.png",
+    "grundlinie": 120.0,
+    "quelle": 4
    }
   ],
   "w": [
    {
     "datei": "u0077_1.png",
-    "grundlinie": 119.0,
+    "grundlinie": 118.0,
     "quelle": 1
    },
    {
     "datei": "u0077_2.png",
-    "grundlinie": 125.0,
+    "grundlinie": 124.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0077_3.png",
+    "grundlinie": 119.0,
+    "quelle": 4
    }
   ],
   "x": [
    {
     "datei": "u0078_1.png",
-    "grundlinie": 113.0,
+    "grundlinie": 114.0,
     "quelle": 1
    },
    {
     "datei": "u0078_2.png",
-    "grundlinie": 109.0,
+    "grundlinie": 110.0,
     "quelle": 2
+   },
+   {
+    "datei": "u0078_3.png",
+    "grundlinie": 114.0,
+    "quelle": 4
    }
   ],
   "y": [
@@ -815,18 +1272,63 @@
     "datei": "u0079_2.png",
     "grundlinie": 120.4,
     "quelle": 2
+   },
+   {
+    "datei": "u0079_3.png",
+    "grundlinie": 120.4,
+    "quelle": 4
    }
   ],
   "z": [
    {
     "datei": "u007a_1.png",
-    "grundlinie": 118.0,
+    "grundlinie": 115.0,
     "quelle": 1
    },
    {
     "datei": "u007a_2.png",
-    "grundlinie": 120.0,
+    "grundlinie": 116.0,
     "quelle": 2
+   },
+   {
+    "datei": "u007a_3.png",
+    "grundlinie": 110.0,
+    "quelle": 4
+   }
+  ],
+  "{": [
+   {
+    "datei": "u007b_1.png",
+    "grundlinie": 184.08,
+    "quelle": 3
+   }
+  ],
+  "|": [
+   {
+    "datei": "u007c_1.png",
+    "grundlinie": 182.08,
+    "quelle": 3
+   }
+  ],
+  "}": [
+   {
+    "datei": "u007d_1.png",
+    "grundlinie": 184.08,
+    "quelle": 3
+   }
+  ],
+  "~": [
+   {
+    "datei": "u007e_1.png",
+    "grundlinie": 80.7,
+    "quelle": 3
+   }
+  ],
+  "£": [
+   {
+    "datei": "u00a3_1.png",
+    "grundlinie": 167.0,
+    "quelle": 3
    }
   ],
   "¨": [
@@ -839,62 +1341,130 @@
   "Ä": [
    {
     "datei": "u00c4_1.png",
-    "grundlinie": 229.0,
+    "grundlinie": 227.0,
     "quelle": 1
+   },
+   {
+    "datei": "u00c4_2.png",
+    "grundlinie": 234.0,
+    "quelle": 4
    }
   ],
   "Ö": [
    {
     "datei": "u00d6_1.png",
-    "grundlinie": 217.0,
+    "grundlinie": 218.0,
     "quelle": 1
+   },
+   {
+    "datei": "u00d6_2.png",
+    "grundlinie": 224.0,
+    "quelle": 4
    }
   ],
   "Ü": [
    {
     "datei": "u00dc_1.png",
-    "grundlinie": 240.0,
+    "grundlinie": 236.0,
     "quelle": 1
+   },
+   {
+    "datei": "u00dc_2.png",
+    "grundlinie": 244.0,
+    "quelle": 4
    }
   ],
   "ß": [
    {
     "datei": "u00df_1.png",
-    "grundlinie": 160.6,
+    "grundlinie": 163.55,
     "quelle": 1
+   },
+   {
+    "datei": "u00df_2.png",
+    "grundlinie": 163.55,
+    "quelle": 4
    }
   ],
   "ä": [
    {
     "datei": "u00e4_1.png",
-    "grundlinie": 163.0,
+    "grundlinie": 162.0,
     "quelle": 1
+   },
+   {
+    "datei": "u00e4_2.png",
+    "grundlinie": 177.0,
+    "quelle": 4
    }
   ],
   "ö": [
    {
     "datei": "u00f6_1.png",
-    "grundlinie": 181.0,
+    "grundlinie": 176.0,
     "quelle": 1
+   },
+   {
+    "datei": "u00f6_2.png",
+    "grundlinie": 175.0,
+    "quelle": 4
    }
   ],
   "ü": [
    {
     "datei": "u00fc_1.png",
-    "grundlinie": 162.0,
+    "grundlinie": 163.0,
     "quelle": 1
+   },
+   {
+    "datei": "u00fc_2.png",
+    "grundlinie": 162.0,
+    "quelle": 4
+   }
+  ],
+  "‘": [
+   {
+    "datei": "u2018_1.png",
+    "grundlinie": 175.57,
+    "quelle": 3
+   }
+  ],
+  "’": [
+   {
+    "datei": "u2019_1.png",
+    "grundlinie": 175.57,
+    "quelle": 3
+   }
+  ],
+  "“": [
+   {
+    "datei": "u201c_1.png",
+    "grundlinie": 175.57,
+    "quelle": 3
+   }
+  ],
+  "”": [
+   {
+    "datei": "u201d_1.png",
+    "grundlinie": 175.57,
+    "quelle": 3
    }
   ],
   "j": [
    {
     "datei": "u006a_1.png",
-    "grundlinie": 169.0,
+    "grundlinie": 155.5,
     "quelle": 1
    },
    {
     "datei": "u006a_2.png",
-    "grundlinie": 169.0,
+    "grundlinie": 155.5,
     "quelle": 2
+   },
+   {
+    "datei": "u006a_3.png",
+    "grundlinie": 155.5,
+    "quelle": 4
    }
   ]
  },
@@ -907,46 +1477,100 @@
   },
   {
    "fuer": "Ä",
-   "bild": "akzent_00c4.png",
-   "mitte_rel": 0.49236641221374045,
-   "abstand": 0.23617979540065231,
-   "mitte_x": 0.09545454545454546
+   "bild": "akzent_00c4_v1.png",
+   "quelle": 1,
+   "mitte_rel": 0.49612403100775193,
+   "abstand": 0.22262353286320213,
+   "mitte_x": 0.08636363636363636
+  },
+  {
+   "fuer": "Ä",
+   "bild": "akzent_00c4_v4.png",
+   "quelle": 4,
+   "mitte_rel": 0.382183908045977,
+   "abstand": 0.29285452549432744,
+   "mitte_x": 0.2727272727272727
   },
   {
    "fuer": "Ö",
-   "bild": "akzent_00d6.png",
-   "mitte_rel": 0.4444444444444444,
-   "abstand": 0.14328987920918382,
-   "mitte_x": 0.19545454545454546
+   "bild": "akzent_00d6_v1.png",
+   "quelle": 1,
+   "mitte_rel": 0.44155844155844154,
+   "abstand": 0.13711267712120292,
+   "mitte_x": 0.2
+  },
+  {
+   "fuer": "Ö",
+   "bild": "akzent_00d6_v4.png",
+   "quelle": 4,
+   "mitte_rel": 0.5243243243243243,
+   "abstand": 0.13805782606991063,
+   "mitte_x": -0.05454545454545454
   },
   {
    "fuer": "Ü",
-   "bild": "akzent_00dc.png",
-   "mitte_rel": 0.4900662251655629,
-   "abstand": 0.22939157187658826,
-   "mitte_x": -0.013636363636363636
+   "bild": "akzent_00dc_v1.png",
+   "quelle": 1,
+   "mitte_rel": 0.49324324324324326,
+   "abstand": 0.2294387686781215,
+   "mitte_x": -0.01818181818181818
   },
   {
-   "fuer": "ä",
-   "bild": "akzent_00e4.png",
-   "mitte_rel": 0.4352517985611511,
-   "abstand": 0.04951258264981759,
-   "mitte_x": 0.07272727272727272
-  },
-  {
-   "fuer": "ö",
-   "bild": "akzent_00f6.png",
-   "mitte_rel": 0.46621621621621623,
-   "abstand": 0.20888434463700956,
+   "fuer": "Ü",
+   "bild": "akzent_00dc_v4.png",
+   "quelle": 4,
+   "mitte_rel": 0.4228571428571429,
+   "abstand": 0.2543147264650389,
    "mitte_x": 0.11818181818181818
   },
   {
+   "fuer": "ä",
+   "bild": "akzent_00e4_v1.png",
+   "quelle": 1,
+   "mitte_rel": 0.4352517985611511,
+   "abstand": 0.057324467828908286,
+   "mitte_x": 0.06818181818181818
+  },
+  {
+   "fuer": "ä",
+   "bild": "akzent_00e4_v4.png",
+   "quelle": 4,
+   "mitte_rel": 0.5367647058823529,
+   "abstand": 0.17399913798960076,
+   "mitte_x": -0.16818181818181818
+  },
+  {
+   "fuer": "ö",
+   "bild": "akzent_00f6_v1.png",
+   "quelle": 1,
+   "mitte_rel": 0.4722222222222222,
+   "abstand": 0.19134059891644753,
+   "mitte_x": 0.10454545454545454
+  },
+  {
+   "fuer": "ö",
+   "bild": "akzent_00f6_v4.png",
+   "quelle": 4,
+   "mitte_rel": 0.5409836065573771,
+   "abstand": 0.18925437209901835,
+   "mitte_x": -0.09545454545454546
+  },
+  {
    "fuer": "ü",
-   "bild": "akzent_00fc.png",
-   "mitte_rel": 0.4386792452830189,
-   "abstand": 0.09872258440458033,
-   "mitte_x": 0.05454545454545454
+   "bild": "akzent_00fc_v1.png",
+   "quelle": 1,
+   "mitte_rel": 0.4392523364485981,
+   "abstand": 0.08240796473677514,
+   "mitte_x": 0.05909090909090909
+  },
+  {
+   "fuer": "ü",
+   "bild": "akzent_00fc_v4.png",
+   "quelle": 4,
+   "mitte_rel": 0.48695652173913045,
+   "abstand": 0.11804885379423583,
+   "mitte_x": 0.06363636363636363
   }
  ],
- "strich": 0.22073307102919862
+ "strich": 0.23535022354694488
 }

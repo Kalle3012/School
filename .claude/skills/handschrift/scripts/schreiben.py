@@ -57,7 +57,8 @@ def warne(t):
 #  Glyphen laden
 # =========================================================================
 class Variante:
-    def __init__(self, bild, grundlinie, ppu):
+    def __init__(self, bild, grundlinie, ppu, quelle=0):
+        self.quelle = quelle                  # Nummer der Calligraphr-Vorlage
         self.a = bild                         # float32 0..1, gespeicherte Auflösung
         self.gl = grundlinie                  # y-Pixel der Grundlinie
         self.ppu = ppu
@@ -79,7 +80,7 @@ class Variante:
 
 
 class Schrift:
-    def __init__(self, stift="original", umlaute="vorlage"):
+    def __init__(self, stift="original", umlaute="striche"):
         j = json.load(open(os.path.join(GLYPH_DIR, "glyphen.json"), encoding="utf-8"))
         self.ppu = j["einheit_px"]
         self.klassen = j["klassen"]
@@ -88,10 +89,18 @@ class Schrift:
         self.umlaute = umlaute
         self.gl = {}
         for ch, vs in j["glyphen"].items():
-            self.gl[ch] = [Variante(self._lade(v["datei"]), v["grundlinie"], self.ppu) for v in vs]
-        self.akzente = {}
+            self.gl[ch] = [Variante(self._lade(v["datei"]), v["grundlinie"], self.ppu, v.get("quelle", 0))
+                           for v in vs]
+        self.akzente = {}                      # Zeichen -> Liste deiner Umlaut-Zeichen (Striche/Punkte)
         for a in j.get("akzente", []):
-            self.akzente[a["fuer"]] = dict(a, bild=self._lade(a["bild"]))
+            bild = self._lade(a["bild"])
+            m = bild > 0.3
+            ys, xs = np.where(m.any(1))[0], np.where(m.any(0))[0]
+            spalten = m.any(0)[xs[0]:xs[-1] + 1] if len(xs) else np.array([])
+            # Strich = breit und ohne Lücke (zwei Punkte haben eine Lücke dazwischen)
+            strich = (len(ys) and (xs[-1] - xs[0] + 1) / (ys[-1] - ys[0] + 1) > 2.2
+                      and spalten.all() and a["fuer"] != "¨")
+            self.akzente.setdefault(a["fuer"], []).append(dict(a, bild=bild, strich=bool(strich)))
         if stift == "kuli":
             self.strich *= 0.62
         elif stift == "fein":
@@ -130,27 +139,34 @@ class Schrift:
         x0 += rand_l
         neu[y_oben:y_oben + ak.shape[0], x0:x0 + ak.shape[1]] = np.maximum(
             neu[y_oben:y_oben + ak.shape[0], x0:x0 + ak.shape[1]], ak)
-        return Variante(neu, basis.gl + rand_o, ppu)
+        return Variante(neu, basis.gl + rand_o, ppu, basis.quelle)
 
     def _umlaute_bauen(self):
-        punkte = self.akzente.get("¨")
+        punkte = (self.akzente.get("¨") or [None])[0]
+        alle_striche = [a for lst in self.akzente.values() for a in lst if a["strich"]]
         for u, b in {"ä": "a", "ö": "o", "ü": "u", "Ä": "A", "Ö": "O", "Ü": "U"}.items():
             if b not in self.gl:
                 continue
-            eigen = self.akzente.get(u)
+            eigene = self.akzente.get(u, [])
+            orig = self.gl.get(u, [])
             if self.umlaute == "punkte" and punkte:
                 self.gl[u] = [self._akzent_auf(v, punkte["bild"], 0.22, 0.0) for v in self.gl[b]]
                 continue
-            if self.umlaute == "striche" and u == "Ä" and "Ö" in self.akzente:
-                eigen = self.akzente["Ö"]
-                self.gl[u] = []
-            if eigen is None:
+            if self.umlaute == "striche":
+                # nur Originale mit Strich behalten, Akzente nur Striche
+                strich_q = {a.get("quelle") for a in eigene if a["strich"]}
+                orig = [v for v in orig if v.quelle in strich_q]
+                eigene = [a for a in eigene if a["strich"]] or [a for a in alle_striche if a["fuer"].isupper() == u.isupper()]
+            if not eigene:
+                self.gl[u] = orig
                 continue
-            vorhanden = self.gl.get(u, [])
-            # zusätzliche Varianten: andere Basis-Buchstaben + dein Akzent
-            zusatz = [self._akzent_auf(v, eigen["bild"], max(0.08, eigen["abstand"]), eigen["mitte_x"])
-                      for v in self.gl[b][len(vorhanden) and 1:]]
-            self.gl[u] = vorhanden + zusatz
+            # Basis-Varianten aus Vorlagen ohne eigenes Umlaut-Original bekommen deinen Akzent
+            mit_original = {v.quelle for v in orig}
+            zusatz = []
+            for i, v in enumerate(vb for vb in self.gl[b] if vb.quelle not in mit_original):
+                akz = eigene[i % len(eigene)]
+                zusatz.append(self._akzent_auf(v, akz["bild"], max(0.08, akz["abstand"]), akz["mitte_x"]))
+            self.gl[u] = orig + zusatz
 
 
 # =========================================================================
@@ -286,6 +302,8 @@ SYMBOLE = {
 }
 # Zeichen, die aus einem Vorlagenzeichen + Zusatzstrich entstehen (x relativ zur Tintenbreite 0..1)
 ZUSAMMENGESETZT = {
+    "≤": ("<", [[(0.0, -0.1), (1.0, -0.06)]]),
+    "≥": (">", [[(0.0, -0.06), (1.0, -0.1)]]),
     "≠": ("=", [[(0.22, -0.12), (0.8, 1.12)]]),
     "±": ("+", [[(0.0, -0.08), (1.0, -0.06)]]),
     "$": ("S", [[(0.5, 1.75), (0.5, -0.25)]]),
@@ -631,7 +649,8 @@ BEFEHLE = {
     "iff": "⇔", "rightarrow": "→", "to": "→", "leftarrow": "←", "pi": "π", "alpha": "α", "Delta": "Δ",
     "infty": "∞", "degree": "°", "circ": "°", "%": "%", "{": "{", "}": "}", "euro": "€", "angle": "∠",
     "perp": "⊥", "in": "∈", "cdots": "...", "ldots": "...", "dots": "...", "lt": "<", "gt": ">",
-    "ast": "*", "mid": "|", "vert": "|", "colon": ":", "$": "$", "#": "#", "&": "&", "_": "_",
+    "ast": "*", "mid": "|", "backslash": "\\", "sim": "~", "pounds": "£", "dollar": "$", "lbrace": "{",
+    "rbrace": "}", "lbrack": "[", "rbrack": "]", "langle": "<", "rangle": ">", "hat": "^", "vert": "|", "colon": ":", "$": "$", "#": "#", "&": "&", "_": "_",
     "quad": "  ", "qquad": "    ", ",": " ", ";": " ", ":": " ", " ": " ", "!": "",
     "left": "", "right": "", "displaystyle": "", "big": "", "Big": "", "bigl": "", "bigr": "",
 }
@@ -643,7 +662,9 @@ class Parser:
     ('sqrt', a, idx, deko) | ('hoch', a, deko) | ('tief', a, deko)"""
 
     def __init__(self, s):
-        self.s = s
+        # $…$ nur als Formel-Klammer behandeln, wenn direkt daran Text steht ($x^2$);
+        # sonst ist $ ein Dollarzeichen ("15 $", "$ 20")
+        self.s = re.sub(r"(?<![\\\S])\$(?=\S)([^$]+?)(?<=\S)\$(?!\w)", r"\1", s)
         self.i = 0
         self.deko = 0
 
@@ -715,11 +736,12 @@ class Parser:
                 self.deko = 0 if self.deko == 1 else 1
                 self.i += 2
                 continue
-            if c == "$":
-                self.i += 1
-                continue
             if c == "\\":
                 out += self.befehl()
+                continue
+            if c in "^_" and (self.i + 1 >= len(s) or s[self.i + 1] == " "):
+                self.i += 1
+                out.append(("z", c, self.deko))     # einzelnes ^ oder _ als Zeichen
                 continue
             if c == "^":
                 self.i += 1
@@ -745,9 +767,8 @@ class Parser:
             elif c in BRUECHE:
                 a, b = BRUECHE[c]
                 out.append(("frac", [("z", a, self.deko)], [("z", b, self.deko)], self.deko))
-            elif c in ERSATZ:
-                for e in ERSATZ[c]:
-                    out.append(("sp",) if e == " " else ("z", e, self.deko))
+            elif c in ERSATZ and ERSATZ[c].strip() == "":
+                out.append(("sp",))
             elif c == "*":
                 out.append(("z", "·", self.deko))
             else:
@@ -759,6 +780,8 @@ def zeichen_box(ctx, ch, k):
     s = ctx.s
     if ch in s.gl:
         return [GlyphBox(ctx, ch, k)]
+    if ch in ERSATZ:
+        return [b for e in ERSATZ[ch] for b in (zeichen_box(ctx, e, k) if e != " " else [Leer(0.55 * ctx.U * k)])]
     if ch in ZUSAMMENGESETZT:
         b, st = ZUSAMMENGESETZT[ch]
         if b in s.gl:
@@ -1323,8 +1346,9 @@ def main():
     ap.add_argument("--rechts", type=float, default=25.0, help="rechter Rand (Korrekturrand) in mm")
     ap.add_argument("--oben", type=float, default=20.0)
     ap.add_argument("--unten", type=float, default=15.0)
-    ap.add_argument("--umlaute", default="vorlage", choices=["vorlage", "punkte", "striche"],
-                    help="vorlage = wie in deinen Vorlagen geschrieben")
+    ap.add_argument("--umlaute", default="striche", choices=["striche", "vorlage", "punkte"],
+                    help="striche = deine Umlaut-Striche (Standard), vorlage = alle Originale "
+                         "(Ä teils mit Punkten), punkte = Punkte")
     ap.add_argument("--unruhe", type=float, default=1.0, help="0 = sehr ordentlich, 1 = natürlich, 2 = hastig")
     ap.add_argument("--seed", type=int, default=None, help="gleicher Seed = gleiches Schriftbild")
     ap.add_argument("--dpi", type=int, default=300)

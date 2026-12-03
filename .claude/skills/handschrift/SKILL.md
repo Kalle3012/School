@@ -8,7 +8,8 @@ description: Löst Schulaufgaben (Mathe, Deutsch, Englisch, Bio, Physik, Geschic
 Dieser Skill hat zwei Teile:
 1. **Lösen** – die Aufgabe so sorgfältig lösen, dass sie stimmt (Schritte unten sind Pflicht).
 2. **Schreiben** – die Lösung mit `scripts/schreiben.py` in der Handschrift des Nutzers ausgeben.
-   Die Buchstaben stammen aus seinen Calligraphr-Vorlagen (`glyphen/`, 2 Varianten pro Buchstabe).
+   Die Zeichen stammen aus seinen 4 Calligraphr-Vorlagen (`glyphen/`: 3 Varianten pro Buchstabe,
+   2 pro Ziffer, dazu fast alle Satz- und Sonderzeichen in seiner Schrift).
 
 `SKILL_DIR` = der Ordner, in dem diese SKILL.md liegt (im Repo: `.claude/skills/handschrift`).
 Benötigt nur `python3`, `numpy`, `Pillow` (für `--hintergrund *.pdf` zusätzlich `pdftoppm`).
@@ -66,8 +67,10 @@ Benötigt nur `python3`, `numpy`, `Pillow` (für `--hintergrund *.pdf` zusätzli
 | `\cdot \times \div \pm \approx \neq \le \ge` | · × ÷ ± ≈ ≠ ≤ ≥ |
 | `\Rightarrow \Leftrightarrow \to` | ⇒ ⇔ → |
 | `\pi \alpha \Delta \infty \angle \perp \in` `°` `€` | π α Δ ∞ ∠ ⊥ ∈ ° € |
-| `$…$` | wird ignoriert (LaTeX-Gewohnheit ist okay) |
-| `*` | wird zum Malpunkt · |
+| `$x^2$` | Formel-Klammern werden entfernt (LaTeX-Gewohnheit ist okay); `15 $`, `$ 20` oder `\$` bleiben Dollarzeichen |
+| `*` | wird zum Malpunkt · (echtes Sternchen: `\ast`) |
+| `{ }` | sind Gruppen-Klammern wie in LaTeX – geschweifte Klammer schreiben: `\{` `\}` |
+| Sonderzeichen | `< > [ ] \| ~ ^ # $ £ % & @ „ “ ‘ ’` kommen direkt aus der Handschrift, `\backslash` für \ |
 | `\|  457` (Zeile beginnt mit `\|`) | **Kästchenzeile**: jedes Zeichen in ein eigenes Kästchen (schriftliches Rechnen); Leerzeichen = leeres Kästchen |
 | `\|-----` / `\|=====` | Strich / Doppelstrich unter der vorigen Kästchenzeile (Länge = Anzahl Zeichen) |
 | `::seite` | neue Seite |
@@ -116,7 +119,7 @@ unter die Zeile davor, `|====` den Doppelstrich unter das Ergebnis.
 | `--zeilen-kaestchen` | 2 | kariert: jede wievielte Kästchenlinie eine Zeile ist |
 | `--rand` | `rechts` | Korrekturrand: `rechts`, `links`, `beide`, `kein` |
 | `--links/--rechts/--oben/--unten` | 20/25/20/15 | Seitenränder in mm |
-| `--umlaute` | `vorlage` | `vorlage` (Striche wie in der Vorlage, Ä mit Punkten), `punkte`, `striche` |
+| `--umlaute` | `striche` | `striche` (deine Umlaut-Striche überall), `vorlage` (alle Originale, Ä teils mit Punkten), `punkte` |
 | `--unruhe` | 1.0 | 0 = sehr ordentlich, 1 = natürlich, 2 = hastig |
 | `--seed` | aus Text | anderer Seed = andere „Tagesform“ derselben Handschrift |
 | `--scan` | aus | sieht aus wie eingescannt (leicht schief, Papierton) |
@@ -148,7 +151,9 @@ Für Abgaben ist `schreiben.py` realistischer (Variantenwechsel, Zittern, Brüch
 - Zeichnungen, Diagramme, Graphen und Tabellen mit Linien kann das Skript nicht zeichnen –
   dann dem Nutzer sagen, was er selbst ergänzen muss (oder beschreiben, wie es aussehen soll).
 - Zeichen außerhalb der Vorlage (z. B. `∑`, `✓`, kyrillisch) werden ausgelassen (stderr-Hinweis).
-- Ziffern, `%`, `&`, `@`, `+`, `/`, `=` gibt es nur in einer Variante; Buchstaben in zwei.
+- Nicht aus der Vorlage, sondern im Strich deiner Schrift nachgezeichnet: `× ÷ · ≈ ≠ → ⇒ ⇔ π α Δ ∞ € ° √ ∠ ⊥ ∈`.
+- Dein `<` und `>` sind klein und flach geschrieben (wie in deiner Vorlage) – in Mathe-Abgaben
+  beim Kontrollieren darauf achten, dass sie eindeutig lesbar sind.
 
 ### Handschrift erweitern / neu einlesen
 Neue ausgefüllte Calligraphr-Vorlagen nach `vorlagen/` legen, in `vorlagen/vorlagen.json`
